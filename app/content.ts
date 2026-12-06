@@ -4,6 +4,7 @@ import academicProfile from "../content/academic-profile.json";
 export const {
   profile,
   about,
+  upcomingProgrammes,
   publications,
   thesis,
   outreach,

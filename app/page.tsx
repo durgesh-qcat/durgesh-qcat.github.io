@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { profile, publications, outreach, mathAiFeaturedPost, mathAiAdditionalPosts } from "./content";
+import { profile, publications, outreach, mathAiFeaturedPost, mathAiAdditionalPosts, upcomingProgrammes } from "./content";
 import { AboutStatement } from "./components/about-statement";
 import { PublicationEntry } from "./components/publication-entry";
 import { ThesisEntry } from "./components/thesis-entry";
@@ -46,6 +46,20 @@ export default function AboutPage() {
           <span aria-hidden="true"> · </span>
           <a href={profile.cvUrl}>Curriculum vitae (PDF)</a>
         </p>
+      </section>
+      <section className="home-section" aria-labelledby="programmes-heading">
+        <div className="section-heading">
+          <h2 id="programmes-heading">Upcoming programmes</h2>
+        </div>
+        <ul className="highlight-list">
+          {upcomingProgrammes.map((programme) => (
+            <li key={programme.url}>
+              <a href={programme.url}>{programme.title}</a> · {programme.dates} · {programme.location}
+              <br />
+              {programme.description}
+            </li>
+          ))}
+        </ul>
       </section>
       <section className="home-section" aria-labelledby="publications-heading">
         <div className="section-heading">

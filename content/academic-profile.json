@@ -101,17 +101,23 @@
     "url": "https://cspages.ucalgary.ca/~robin/Theses/ucalgary_2026_kumar_durgesh.pdf",
     "localUrl": "/thesis/durgesh-kumar-msc-thesis.pdf"
   },
-  "research": [
+  "upcomingProgrammes": [
     {
-      "role": "Iliad Intensive",
-      "institution": "LISA",
-      "location": "London",
-      "locationSeparator": ", ",
-      "dates": "Deferred to a later London cohort",
-      "details": [
-        "Iliad Intensive is a competitive, funded, month-long programme hosted at LISA for mathematicians interested in AI safety."
-      ]
+      "title": "AFFINE Superintelligence Alignment Seminar",
+      "url": "https://www.affine.org/program/",
+      "dates": "4–29 January 2027",
+      "location": "Portugal",
+      "description": "A residency on aligning superintelligent AI, with peer teaching and discussions with mentors."
     },
+    {
+      "title": "Iliad Intensive",
+      "url": "https://www.iliad.ac/intensive",
+      "dates": "1–26 February 2027",
+      "location": "LISA, London",
+      "description": "A funded course on the foundations of AI alignment, covering learning theory, agency, and interpretability."
+    }
+  ],
+  "research": [
     {
       "role": "Visiting Researcher",
       "institution": "Tallinn University of Technology (TalTech)",
@@ -338,6 +344,7 @@
       "links": [
         {
           "label": "Project write-up",
+          "websiteOnly": true,
           "url": "https://team-dirac-igp24.vercel.app/"
         },
         {

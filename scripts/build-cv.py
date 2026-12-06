@@ -123,6 +123,11 @@ def build(data, output):
         story.append(entry('<b>' + esc(item['institution']) + '</b>', item['dates'], lines, gap=3))
 
     story.append(heading('Research experience'))
+    for programme in data.get('upcomingProgrammes', []):
+        title = '<b>' + link(programme['title'], programme['url']) + '</b>, ' + esc(programme['location'])
+        dates = programme['dates'] + ' (upcoming)'
+        date_width = pdfmetrics.stringWidth(dates, FONT, DATE.fontSize) + 1
+        story.append(entry(title, dates, [esc(programme['description'])], gap=3, date_width=date_width))
     for item in data['research']:
         lines = [esc(item['institution']) + esc(item.get('locationSeparator', '; ')) + esc(item['location'])]
         lines += [esc(line) for line in item['details']]
@@ -206,8 +211,9 @@ def build(data, output):
         if item.get('authors'):
             lines.append(esc(item['authors']) + '.')
         lines.append(esc(item['description']))
-        if item.get('links'):
-            lines.append(' &nbsp; | &nbsp; '.join(link(x['label'], x['url']) for x in item['links']))
+        resources = [resource for resource in item.get('links', []) if not resource.get('websiteOnly')]
+        if resources:
+            lines.append(' &nbsp; | &nbsp; '.join(link(x['label'], x['url']) for x in resources))
         title = link(item['title'], item['url']) if item.get('url') else esc(item['title'])
         story.append(KeepTogether([p('<b>' + title + '</b>')] + [p(line) for line in lines] + [Spacer(1, 9)]))
 
