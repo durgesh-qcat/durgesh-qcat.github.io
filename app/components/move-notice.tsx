@@ -12,7 +12,9 @@ export function MoveNotice() {
     <aside className="move-notice" aria-labelledby="move-notice-title">
       <div>
         <p id="move-notice-title">My website has moved.</p>
-        <a href={newSite + path}>Visit my new website</a>
+        <p className="move-notice-details">
+          This website is no longer updated. <a href={newSite + path}>See my new website.</a>
+        </p>
       </div>
     </aside>
   );

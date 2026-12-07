@@ -146,11 +146,14 @@ strong {
   width: min(100% - 40px, 800px);
   margin: 0 auto;
 }
-.move-notice p {
+.move-notice #move-notice-title {
   margin: 0 0 .5rem;
   font-size: clamp(1.75rem, 4vw, 2.75rem);
   font-weight: 700;
   line-height: 1.2;
+}
+.move-notice-details {
+  margin: 0;
 }
 .move-notice a {
   color: white;
