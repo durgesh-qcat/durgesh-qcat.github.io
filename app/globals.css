@@ -137,6 +137,29 @@ strong {
   margin: 43px auto 0;
   flex: 1 0 auto;
 }
+.move-notice {
+  background: var(--link);
+  color: white;
+  padding: clamp(1.25rem, 4vw, 2.25rem) 0;
+}
+.move-notice > div {
+  width: min(100% - 40px, 800px);
+  margin: 0 auto;
+}
+.move-notice p {
+  margin: 0 0 .5rem;
+  font-size: clamp(1.75rem, 4vw, 2.75rem);
+  font-weight: 700;
+  line-height: 1.2;
+}
+.move-notice a {
+  color: white;
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+.move-notice a:focus-visible {
+  outline-color: white;
+}
 .page-heading {
   margin-bottom: 27px;
 }

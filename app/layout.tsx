@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { profile } from "./content";
 import { TopNavigation } from "./components/top-navigation";
+import { MoveNotice } from "./components/move-notice";
 import "@fontsource/libre-baskerville/latin-400.css";
 import "@fontsource/libre-baskerville/latin-700.css";
 import "@fontsource/libre-baskerville/latin-400-italic.css";
@@ -39,6 +40,7 @@ export default function RootLayout({
           Skip to content
         </a>
         <TopNavigation />
+        <MoveNotice />
         <main id="main" className="site-content">
           {children}
         </main>
